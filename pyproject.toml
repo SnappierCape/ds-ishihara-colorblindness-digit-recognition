@@ -1,7 +1,7 @@
 [project]
-name = "ishihara_colorblindness"
+name = "ishihara-colorblindness"
 version = "0.1.0"
-description = "Ishihara CNN"
+description = "Ishihara colorblindness digit recognition with cnn"
 readme = "README.md"
 requires-python = ">=3.12, <3.13"
 dependencies = [
